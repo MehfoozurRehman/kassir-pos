@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
-    "start": "next start",
+    "dev": "node initiate && next dev --turbopack",
+    "build": "node initiate && next build --turbopack",
+    "start": "node initiate && next start",
     "lint": "eslint",
     "format": "npx prettier --write ."
   },
