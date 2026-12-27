@@ -4,8 +4,8 @@
   "description": "POS System Monorepo with Electron App and Admin Panel",
   "private": true,
   "scripts": {
-    "build": "node initiate && turbo build",
-    "dev": "node initiate && turbo dev",
+    "build": "turbo build",
+    "dev": "turbo dev",
     "lint": "turbo lint",
     "format": "prettier --write .",
     "clean": "turbo clean",
